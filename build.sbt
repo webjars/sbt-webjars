@@ -38,8 +38,3 @@ scalacOptions ++= (scalaBinaryVersion.value match {
 
 scriptedLaunchOpts ++= Seq("-Xmx1024M", "-Dplugin.version=" + version.value)
 scriptedBufferLog := false
-
-// SkillsJars: extract agent Skills with `./sbta extractSkillsJars`
-skillsJarsOutputDir := Some(file(".kiro/skills"))
-
-libraryDependencies += "com.jamesward" % "skills" % "0.0.33" % Skills
